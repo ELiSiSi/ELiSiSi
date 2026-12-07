@@ -10,6 +10,7 @@ I build the server side of booking and multi-tenant products: APIs, data models,
 | [Loyalty engine](https://github.com/ELiSiSi/multi-tenant-loyalty-platform) | Multi-tenant points ledger with double-entry accounting, live demo | Fastify, MongoDB, Docker |
 | [Rehletna Stay](https://github.com/ELiSiSi/rentspace-backend) | Property availability and booking backend | NestJS, Fastify, Prisma, Redis |
 | [Tour booking API](https://github.com/ELiSiSi/enterprise-tour-booking-api) | Tours, bookings, Stripe payments, email queue | Express, MongoDB, Stripe |
+| [Design patterns](https://github.com/ELiSiSi/Design-Patterns) | Design patterns in TypeScript for a hotel-supplier integration, with the trade-offs written up | TypeScript |
 
 How I build: one module per domain, Postgres as the only source of truth, Redis as cache only, tests around the rules that cannot break (double booking, ledger balance), Docker Compose so it runs with one command.
 
