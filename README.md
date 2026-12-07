@@ -1,16 +1,19 @@
-## Hi there 👋
+# Ahmed Rizq
 
-<!--
-**ELiSiSi/ELiSiSi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer. Node.js and TypeScript, PostgreSQL, MongoDB, Redis.
 
-Here are some ideas to get you started:
+I build the server side of booking and multi-tenant products: APIs, data models, background jobs, and the tests around the rules that must never break. The repos pinned below are the ones worth reading.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Reservio](https://github.com/ELiSiSi/multi-business-booking-platform) | Multi-tenant booking platform with OpenAPI docs and CI | Fastify, PostgreSQL, Redis, BullMQ |
+| [Loyalty engine](https://github.com/ELiSiSi/multi-tenant-loyalty-platform) | Multi-tenant points ledger with double-entry accounting, live demo | Fastify, MongoDB, Docker |
+| [Rehletna Stay](https://github.com/ELiSiSi/rentspace-backend) | Property availability and booking backend | NestJS, Fastify, Prisma, Redis |
+| [Tour booking API](https://github.com/ELiSiSi/enterprise-tour-booking-api) | Tours, bookings, Stripe payments, email queue | Express, MongoDB, Stripe |
+
+How I build: one module per domain, Postgres as the only source of truth, Redis as cache only, tests around the rules that cannot break (double booking, ledger balance), Docker Compose so it runs with one command.
+
+Open to junior backend roles and paid internships, on-site in Egypt or remote.
+
+Email: ahmedrizqelsisi@gmail.com
+LinkedIn: https://www.linkedin.com/in/ahmed-rizq-elsisi
