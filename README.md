@@ -13,6 +13,14 @@ I build the server side of booking and multi-tenant products: APIs, data models,
 
 How I build: one module per domain, Postgres as the only source of truth, Redis as cache only, tests around the rules that cannot break (double booking, ledger balance), Docker Compose so it runs with one command.
 
+## What I care about in code
+
+- Correctness where it is expensive to be wrong: double bookings, ledger balances, payment state.
+- The database is the source of truth; caches and queues never decide anything on their own.
+- One module per domain, so a change stays in one place.
+- Tests around the rules that must never break, not around getters.
+- A README a stranger can run: Docker Compose, one command, no missing steps.
+
 Open to junior backend roles and paid internships, on-site in Egypt or remote.
 
 Email: ahmedrizqelsisi@gmail.com
